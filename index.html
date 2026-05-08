@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentova - IGCSE & O-Level Online Tuition | UAE</title>
+    <meta name="description" content="Mentova provides expert IGCSE and O-Level online tuition for Accounting, Maths, and more. Experienced tutors, flexible scheduling, and UAE-aligned curriculum. Book a free demo today.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F9FAFB;
+            color: #1F2937;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* Header */
+        header {
+            background: white;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #1E40AF;
+        }
+        .cta-button {
+            background: #1E40AF;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+            display: inline-block;
+        }
+        .cta-button:hover {
+            background: #1E3A8A;
+        }
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+        .hero .cta-button {
+            background: white;
+            color: #1E40AF;
+            padding: 14px 32px;
+            font-size: 1.1rem;
+        }
+        /* Sections */
+        section {
+            padding: 60px 0;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            font-weight: 700;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .card h3 {
+            margin-bottom: 10px;
+            color: #1E40AF;
+        }
+        .subject-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .subject-tag {
+            background: #EFF6FF;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 500;
+            color: #1E40AF;
+        }
+        .pricing-card {
+            text-align: center;
+        }
+        .price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1E40AF;
+        }
+        .price small {
+            font-size: 1rem;
+            font-weight: 400;
+            color: #6B7280;
+        }
+        /* Footer */
+        footer {
+            background: #1F2937;
+            color: #D1D5DB;
+            text-align: center;
+            padding: 30px 0;
+            font-size: 0.9rem;
+        }
+        a {
+            color: inherit;
+        }
+        /* FAQ */
+        .faq-item {
+            margin-bottom: 20px;
+        }
+        .faq-item h4 {
+            color: #1E40AF;
+            margin-bottom: 5px;
+        }
+        /* Booking */
+        .booking-box {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .whatsapp-btn {
+            background: #25D366;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 20px;
+        }
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-inner container">
+        <div class="logo">Mentova</div>
+        <a href="#book" class="cta-button">Book a Free Demo</a>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Expert IGCSE & O-Level Tuition<br>for UAE Students</h1>
+        <p>Specializing in Accounting, Maths, and core subjects. Live online classes with top-tier instructors who follow the Cambridge and Edexcel syllabi. Start with a free trial.</p>
+        <a href="#book" class="cta-button">Try a Free Class – No Commitment</a>
+    </div>
+</section>
+
+<section class="container">
+    <h2 class="section-title">Why Parents Choose Mentova</h2>
+    <div class="grid-3">
+        <div class="card">
+            <h3>🇦🇪 UAE Curriculum Focused</h3>
+            <p>We strictly follow IGCSE (Cambridge & Edexcel) and O-Level specifications used in Dubai, Abu Dhabi, and Sharjah schools. Past paper practice, grade boundaries, and exam technique are core to every session.</p>
+        </div>
+        <div class="card">
+            <h3>🧑‍🏫 Top Pakistani Tutors</h3>
+            <p>Our team consists of highly qualified, experienced instructors from Pakistan who have a deep understanding of British curricula and a passion for teaching. Each tutor is vetted and trained.</p>
+        </div>
+        <div class="card">
+            <h3>💻 Flexible & Interactive</h3>
+            <p>Attend live one-on-one or small group sessions via Zoom or Google Meet, with interactive whiteboards, screen sharing, and recorded sessions for revision. Reschedule easily.</p>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <h2 class="section-title">Subjects We Cover</h2>
+    <div class="grid-3">
+        <div class="card">
+            <h3>Accounting</h3>
+            <ul>
+                <li>IGCSE Accounting (0452)</li>
+                <li>O-Level Principles of Accounts (7110)</li>
+                <li>AS/A-Level Accounting (9706)</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Mathematics</h3>
+            <ul>
+                <li>IGCSE Mathematics (0580/0980)</li>
+                <li>Additional Mathematics (0606)</li>
+                <li>O-Level Mathematics (4024)</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Other Subjects</h3>
+            <p>We also offer tutoring in Physics, Chemistry, Biology, Economics, and Business Studies through our trusted partner tutors. Contact us for availability.</p>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <h2 class="section-title">How It Works</h2>
+    <div class="grid-3">
+        <div class="card" style="text-align: center;">
+            <div style="font-size: 2rem; color:#1E40AF; margin-bottom:10px;">1</div>
+            <h3>Book a Free Trial</h3>
+            <p>Choose a subject and schedule a 30-minute demo class at your convenient time. No payment required.</p>
+        </div>
+        <div class="card" style="text-align: center;">
+            <div style="font-size: 2rem; color:#1E40AF; margin-bottom:10px;">2</div>
+            <h3>Meet Your Tutor</h3>
+            <p>We match your child with the best instructor based on their learning style, curriculum, and goals.</p>
+        </div>
+        <div class="card" style="text-align: center;">
+            <div style="font-size: 2rem; color:#1E40AF; margin-bottom:10px;">3</div>
+            <h3>Start Regular Classes</h3>
+            <p>Select a package and begin your learning journey. Track progress with monthly reports.</p>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <h2 class="section-title">Simple, Transparent Pricing</h2>
+    <div class="grid-3">
+        <div class="card pricing-card">
+            <h3>Single Class</h3>
+            <div class="price">45 AED <small>/class</small></div>
+            <p>1-hour online session</p>
+            <p>Flexible scheduling</p>
+            <a href="#book" class="cta-button" style="margin-top: 15px;">Start Now</a>
+        </div>
+        <div class="card pricing-card">
+            <h3>8-Class Package</h3>
+            <div class="price">320 AED</div>
+            <p>40 AED / class</p>
+            <p>Save 45 AED</p>
+            <a href="#book" class="cta-button" style="margin-top: 15px;">Choose Plan</a>
+        </div>
+        <div class="card pricing-card">
+            <h3>Group Class (2-4 students)</h3>
+            <div class="price">35 AED <small>/student</small></div>
+            <p>Same curriculum alignment</p>
+            <p>Peer learning benefits</p>
+            <a href="#book" class="cta-button" style="margin-top: 15px;">Inquire</a>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="faq-item">
+        <h4>Are your tutors familiar with the UAE exam boards?</h4>
+        <p>Yes, all our tutors receive training on Cambridge International Examinations (CIE) and Pearson Edexcel syllabi, including the specific papers and assessment styles used in UAE schools.</p>
+    </div>
+    <div class="faq-item">
+        <h4>Can I pay in AED securely?</h4>
+        <p>Absolutely. We send you a secure payment link (via Payoneer or Stripe) where you can pay with your UAE credit/debit card. No international transfer needed.</p>
+    </div>
+    <div class="faq-item">
+        <h4>How do I reschedule or cancel a class?</h4>
+        <p>You can reschedule up to 6 hours before the class by contacting your tutor directly via WhatsApp. Our policy is flexible and parent-friendly.</p>
+    </div>
+    <div class="faq-item">
+        <h4>Do you offer reporting or progress tracking?</h4>
+        <p>Yes, after every 4 sessions the tutor provides a short progress update. You'll know exactly how your child is improving.</p>
+    </div>
+</section>
+
+<section id="book" class="container">
+    <div class="booking-box">
+        <h2 style="margin-bottom: 15px;">Ready to Get Started?</h2>
+        <p style="margin-bottom: 20px;">Book a free 30-minute demo on a date and time that suits you. No obligation.</p>
+        <!-- Replace YOUR_CALENDLY_USERNAME with your actual Calendly link -->
+        <a href="https://calendly.com/YOUR_USERNAME/mentova-demo" target="_blank" class="cta-button" style="background:#10B981;">📅 Schedule Free Demo via Calendly</a>
+        <p style="margin: 20px 0;">Or message us directly on WhatsApp:</p>
+        <!-- Replace 1234567890 with your WhatsApp number (with country code, no +) -->
+        <a href="https://wa.me/1234567890?text=Hello%20Mentova%2C%20I%27m%20interested%20in%20a%20trial%20class." target="_blank" class="whatsapp-btn">
+            💬 Chat on WhatsApp
+        </a>
+        <p style="margin-top: 25px; font-size:0.9rem; color:#6B7280;">We'll reply within 30 minutes, Insha'Allah.</p>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2025 Mentova. All rights reserved. | Online Tuition from Pakistan for UAE Students</p>
+        <p style="margin-top: 8px;">Follow us on <a href="#">Instagram</a> and <a href="#">TikTok</a> for study tips.</p>
+    </div>
+</footer>
+
+</body>
+</html>
